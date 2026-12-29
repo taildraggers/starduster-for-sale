@@ -1,0 +1,65 @@
+{
+ "version": 1,
+ "page_title": "Other Starduster Ads on the Web",
+ "updated": "2026-12-29T23:30:53+00:00",
+ "count": 4,
+ "disclaimer": "External listings are provided for informational purposes. Taildraggers.com is not affiliated with or endorsed by the originating listing sites. Listing information remains the responsibility of the original publisher. Clicking an external listing will take you to the source website.",
+ "search_heading": "Search More Starduster Listings",
+ "search_intro": "View additional Starduster listings at these fine sites:",
+ "search_links": [
+  {
+   "name": "Trade-A-Plane",
+   "url": "https://www.trade-a-plane.com/filtered/search?s-type=aircraft&s-keyword-search=starduster&s-original-search=starduster"
+  },
+  {
+   "name": "Controller",
+   "url": "https://www.controller.com/listings?keywords=starduster"
+  },
+  {
+   "name": "ASO",
+   "url": "https://aso.com/search?q=Starduster"
+  }
+ ],
+ "listings": [
+  {
+   "title": "1974 Starduster Too SA-300",
+   "url": "https://www.barnstormers.com/classified-2071321-1974-Starduster-SA300-Biplane.html",
+   "price": "$19,000",
+   "price_value": 19000,
+   "location": "Tomball, TX",
+   "date_posted": "December 22, 2026",
+   "date": "2026-12-22",
+   "site": "Barnstormers.com"
+  },
+  {
+   "title": "Starduster SA-100",
+   "url": "https://www.barnstormers.com/classified-2022765-Stolp-Starduster,-SA100.html",
+   "price": "$20,000",
+   "price_value": 20000,
+   "location": "Unknown",
+   "date_posted": "December 6, 2026",
+   "date": "2026-12-06",
+   "site": "Barnstormers.com"
+  },
+  {
+   "title": "Starduster Too SA-300",
+   "url": "https://www.barnstormers.com/classified-2087195-Starduster-SA-300.html",
+   "price": "$20,000",
+   "price_value": 20000,
+   "location": "Elmore, AL",
+   "date_posted": "December 6, 2026",
+   "date": "2026-12-06",
+   "site": "Barnstormers.com"
+  },
+  {
+   "title": "1983 Starduster",
+   "url": "https://www.barnstormers.com/classified-2075720-1983-SS101-SuperStarduster.html",
+   "price": "$32,000",
+   "price_value": 32000,
+   "location": "Littleton, NC",
+   "date_posted": "November 30, 2026",
+   "date": "2026-11-30",
+   "site": "Barnstormers.com"
+  }
+ ]
+}
