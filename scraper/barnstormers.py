@@ -48,6 +48,9 @@ _STARDUSTER_RE = re.compile(r"star\s*-?\s*duster", re.IGNORECASE)
 # (SA-100), with the SA- model code kept when the ad gives it ("SA-300",
 # "SA300", "SA 300" - URL slugs read hyphens as spaces).
 _CODE_RE = re.compile(r"\bsa\s?-?\s?(100|300)(?!\d)", re.IGNORECASE)
+# The Super Starduster (SA-101, often written "SS101"), a higher-powered
+# single-seater.
+_SUPER_RE = re.compile(r"super\s*-?\s*star\s*-?\s*duster|\b(?:sa|ss)\s?-?\s?101(?!\d)", re.IGNORECASE)
 _TOO_RE = re.compile(r"star\s*-?\s*duster\s*-?\s*(?:too|two|ii|2)\b", re.IGNORECASE)
 # Other biplanes and makes. A "Starduster" title naming one of these is a
 # comparison or a mixed ad, and is dropped.
@@ -60,6 +63,8 @@ _OTHER_MAKE_RE = re.compile(
 def _extract_model(title: str) -> tuple[str, str] | None:
     if not _STARDUSTER_RE.search(title) or _OTHER_MAKE_RE.search(title):
         return None
+    if _SUPER_RE.search(title):
+        return "", "Super Starduster SA-101"
     code = _CODE_RE.search(title)
     two_seat = bool(_TOO_RE.search(title)) or bool(code and code.group(1) == "300")
     model = "Starduster Too" if two_seat else "Starduster"

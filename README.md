@@ -21,7 +21,8 @@ Daily aggregator of Starduster aircraft classified listings from
   dropped (phrases like "kit built" are allowed - see `ALLOWED_PHRASES` in
   `scraper/common.py`). Every surviving listing's title is rewritten to a canonical
   **`YEAR Starduster MODEL`** form - `Starduster Too` for the two-seat SA-300,
-  `Starduster` for the single-seat SA-100, plus the SA- code when the ad gives it -
+  `Starduster` for the single-seat SA-100, `Super Starduster SA-101` for its
+  higher-powered sibling, plus the SA- code when the ad gives it -
   e.g. `1985 Starduster Too SA-300`, leaving the year off when the ad doesn't state one.
 - Ads priced under $1,000 are dropped as parts listings (`MIN_AIRCRAFT_PRICE` in
   `scraper/common.py`).
