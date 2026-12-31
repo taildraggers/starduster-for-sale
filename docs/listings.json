@@ -1,7 +1,7 @@
 {
  "version": 1,
  "page_title": "Other Starduster Ads on the Web",
- "updated": "2026-12-30T13:02:51+00:00",
+ "updated": "2026-12-31T13:02:59+00:00",
  "count": 4,
  "disclaimer": "External listings are provided for informational purposes. Taildraggers.com is not affiliated with or endorsed by the originating listing sites. Listing information remains the responsibility of the original publisher. Clicking an external listing will take you to the source website.",
  "search_heading": "Search More Starduster Listings",
@@ -32,6 +32,16 @@
    "site": "Barnstormers.com"
   },
   {
+   "title": "1983 Super Starduster SA-101",
+   "url": "https://www.barnstormers.com/classified-2082236-83-SuperStarduster-SS101SA101.html",
+   "price": "$32,000",
+   "price_value": 32000,
+   "location": "Littleton, NC",
+   "date_posted": "December 9, 2026",
+   "date": "2026-12-09",
+   "site": "Barnstormers.com"
+  },
+  {
    "title": "Starduster SA-100",
    "url": "https://www.barnstormers.com/classified-2022765-Stolp-Starduster,-SA100.html",
    "price": "$20,000",
@@ -49,16 +59,6 @@
    "location": "Elmore, AL",
    "date_posted": "December 6, 2026",
    "date": "2026-12-06",
-   "site": "Barnstormers.com"
-  },
-  {
-   "title": "1983 Super Starduster SA-101",
-   "url": "https://www.barnstormers.com/classified-2075720-1983-SS101-SuperStarduster.html",
-   "price": "$32,000",
-   "price_value": 32000,
-   "location": "Littleton, NC",
-   "date_posted": "November 30, 2026",
-   "date": "2026-11-30",
    "site": "Barnstormers.com"
   }
  ]
